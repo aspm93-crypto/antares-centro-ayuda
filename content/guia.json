@@ -1,9 +1,9 @@
 {
   "site_version": "1.1.235",
-  "hero_tag": "GUÍA DE USO · V1.1.235",
-  "hero_title": "Todo Antares,",
-  "hero_accent": "explicado en un lugar.",
-  "hero_summary": "Encuentra los pasos para trabajar en TalkyTimes con Antares Helper. Busca por tarea, botón o problema, por ejemplo «escuchar un favorito», «traducir una carta» o «exportar chat».",
+  "hero_tag": "GUÍA DE USO",
+  "hero_title": "Antares Helper",
+  "hero_accent": "para TalkyTimes y Afternoonbreaks",
+  "hero_summary": "Busca una tarea, un botón o un problema. Por ejemplo, prueba con «escuchar un favorito», «traducir una carta» o «exportar chat».",
   "sections": [
     {
       "id": "inicio",
@@ -14,7 +14,7 @@
       "features": [
         {
           "title": "Abrir y activar",
-          "body": "Abre tu perfil en TalkyTimes y pulsa el icono de Antares Helper. En **Activación de licencia**, usa **Autodetectar**, compara el ID con el de tu propio perfil y pulsa **Verificar acceso por ID**. Abre **Cuenta** para comprobar el plan y la vigencia.",
+          "body": "Abre tu perfil en TalkyTimes o Afternoonbreaks y pulsa el icono de Antares Helper. En **Activación de licencia**, usa **Autodetectar**, compara el ID con el de tu propio perfil y pulsa **Verificar acceso por ID**. Abre **Cuenta** para comprobar el plan y la vigencia.",
           "tip": "Si el ID activo difiere del autorizado, Antares deshabilita el envío y la automatización. Vuelve al perfil vinculado antes de iniciar un lote.",
           "image": ""
         },
@@ -87,7 +87,7 @@
         {
           "title": "💚 Chat que factura",
           "body": "En esta versión, el verde se confirma al leer juntos los contadores de **10 mensajes y 2 cartas**. Por ejemplo, 10/1 todavía no cumple la condición. Tras enviar una carta, espera la actualización de los contadores del contacto.",
-          "tip": "Estos son los contadores que reconoce Antares en TalkyTimes. Para verificar ingresos, consulta tu registro de facturación.",
+          "tip": "Antares muestra los contadores disponibles en la plataforma activa. Para verificar ingresos, consulta tu registro de facturación.",
           "image": ""
         },
         {
@@ -114,7 +114,7 @@
       "id": "audios",
       "title": "Audios favoritos",
       "symbol": "★",
-      "eyebrow": "EN TALKYTIMES",
+      "eyebrow": "TalkyTimes y Afternoonbreaks",
       "summary": "Guarda audios por perfil, escucha una muestra y elige el archivo correcto en el chat.",
       "features": [
         {
@@ -137,14 +137,14 @@
         },
         {
           "title": "Seleccionar el audio en un chat y enviarlo",
-          "body": "Abre la conversación y el selector de audios de TalkyTimes. Junto a **Audio**, abre **★ Audios favoritos** y busca por nombre. Pulsa **Seleccionar** si la tarjeta ya está cargada o **Localizar y seleccionar** si Antares tiene que buscarla. Comprueba la selección en el panel de TalkyTimes y pulsa su botón de envío cuando corresponda.",
+          "body": "Abre el selector de audios en la conversación. Junto a **Audio**, abre **★ Audios favoritos** y busca por nombre. Pulsa **Seleccionar** si la tarjeta ya está cargada o **Localizar y seleccionar** si Antares tiene que buscarla. Confirma en el chat que elegiste el audio correcto antes de enviarlo.",
           "tip": "El selector muestra hasta 55 coincidencias. Un favorito guardado puede no estar disponible en esa conversación. Puedes detener la búsqueda o cerrar el panel con Esc.",
           "image": ""
         },
         {
           "title": "No veo la estrella o mi lista aparece vacía",
           "body": "Comprueba que estás en el perfil correcto y que Antares ha verificado su acceso. Abre la galería de audios en Manage Media para marcar el primero. En el chat, abre el selector de Audio para ver el acceso a favoritos. Borra el texto de búsqueda para ver la lista completa del perfil.",
-          "tip": "Las etiquetas Listened y Unlistened señalan el estado de escucha de TalkyTimes. La estrella indica que tú guardaste el audio.",
+          "tip": "Las etiquetas Listened y Unlistened indican si el destinatario escuchó el audio. La estrella indica que tú guardaste el audio.",
           "image": ""
         }
       ]
@@ -153,7 +153,7 @@
       "id": "traduccion",
       "title": "Traducción y exportación",
       "symbol": "⇄",
-      "eyebrow": "EN TALKYTIMES",
+      "eyebrow": "TalkyTimes y Afternoonbreaks",
       "summary": "Traduce un borrador, lee mensajes y cartas en tu idioma o descarga una conversación.",
       "features": [
         {
@@ -180,8 +180,8 @@
       "id": "bandejas",
       "title": "Bandejas y recarga",
       "symbol": "↻",
-      "eyebrow": "EN TALKYTIMES",
-      "summary": "Consulta cartas leídas, filtra contactos online y controla cuándo se actualiza TalkyTimes.",
+      "eyebrow": "TalkyTimes y Afternoonbreaks",
+      "summary": "Consulta cartas leídas, filtra contactos online y controla cuándo se recarga la página.",
       "features": [
         {
           "title": "Read · localizar cartas leídas",
@@ -207,12 +207,12 @@
       "id": "reportes",
       "title": "Reportes y VIP",
       "symbol": "♙",
-      "eyebrow": "EN TALKYTIMES",
+      "eyebrow": "TalkyTimes y Afternoonbreaks",
       "summary": "Accede a las notas de clientes y a la lista VIP desde el chat.",
       "features": [
         {
-          "title": "Reporte TalkyTimes · clientes y notas",
-          "body": "Desde los controles del chat, abre **Reporte TalkyTimes (Clientes y notas)**. Comprueba el cliente y su ID antes de guardar una anotación. En **Reportes** puedes consultar los registros y agregar notas al cliente correspondiente.",
+          "title": "Reporte de clientes y notas",
+          "body": "Desde los controles del chat, abre **Reporte** para consultar los clientes y sus notas. Comprueba el cliente y su ID antes de guardar una anotación. En **Reportes** puedes consultar los registros y agregar notas al cliente correspondiente.",
           "tip": "",
           "image": ""
         },
@@ -329,7 +329,7 @@
       "features": [
         {
           "title": "Texto de la publicación",
-          "body": "Redacta entre **100 y 3500 caracteres** o pulsa **Sugerir Post** para preparar el texto. Puedes traducirlo al inglés desde las herramientas de redacción. Comprueba el contador antes de continuar.",
+          "body": "Redacta entre **100 y 3500 caracteres** o elige un tema y pulsa **Sugerir Post**. El mínimo de **150 caracteres** solo se aplica a las sugerencias en inglés. Revisa el borrador antes de continuar.",
           "tip": "",
           "image": ""
         },
@@ -340,14 +340,14 @@
           "image": ""
         },
         {
-          "title": "Pausas y destinatarios",
-          "body": "Introduce los IDs de clientes uno por línea. También puedes usar **Cargar Con Post del Scraper**, **Cargar Todos** o **Vaciar**. Elige Rápido (15 s), Normal (22 s) o Cauteloso (30–45 s). Con el lote en marcha puedes **Pausar** o **Detener**.",
-          "tip": "El rayo del Scraper identifica un candidato. Si TalkyTimes no abre el formulario de Post, revisa el último fallo y el ID en el progreso.",
+          "title": "Destinatarios y progreso",
+          "body": "Introduce los IDs de clientes, uno por línea, o pulsa **Cargar Con Post del Scraper**. Usa **Vaciar** para limpiar la lista. Comprueba los destinatarios antes de iniciar el lote. Puedes consultar el progreso o pulsar **Detener**.",
+          "tip": "El rayo del Scraper identifica un candidato. Si la plataforma no abre el formulario de publicación, revisa el último fallo y el ID en el progreso.",
           "image": ""
         },
         {
-          "title": "Modo silencioso (beta)",
-          "body": "Actívalo para reutilizar una pestaña inactiva durante el lote. Si TalkyTimes exige el foco, el proceso se detiene. Revisa el resultado del último intento antes de desmarcar la opción y continuar en modo visible.",
+          "title": "Envío en segundo plano",
+          "body": "Antares puede reutilizar una pestaña auxiliar durante el lote en TalkyTimes y Afternoonbreaks. En versiones que muestran la opción de modo silencioso, actívala para usar esa pestaña. Si el proceso se detiene, revisa el resultado del último intento antes de continuar.",
           "tip": "",
           "image": ""
         },
@@ -381,7 +381,7 @@
         {
           "title": "Bucle infinito ON",
           "body": "El ciclo repite las pasadas con pausas hasta pulsar Detener, sujeto a las restricciones del servicio.",
-          "tip": "No significa que TalkyTimes permita acciones ilimitadas.",
+          "tip": "Respeta los límites de la plataforma que utilices, tanto en TalkyTimes como en Afternoonbreaks.",
           "image": ""
         },
         {
@@ -506,7 +506,7 @@
       "features": [
         {
           "title": "Perfil del personaje",
-          "body": "Abre **IA → Perfil del personaje**. Usa **Actualizar desde Mi perfil** para importar los datos de tu perfil de TalkyTimes. El panel indica una sincronización automática cada 24 horas. Revisa nombre, edad, género, destinatario, estado civil, origen, ocupación, situación laboral, intereses y biografía. Pulsa **Guardar perfil** al terminar.",
+          "body": "Abre **IA → Perfil del personaje**. Usa **Actualizar desde Mi perfil** para importar los datos de tu perfil de TalkyTimes o Afternoonbreaks. El panel indica una sincronización automática cada 24 horas. Revisa nombre, edad, género, destinatario, estado civil, origen, ocupación, situación laboral, intereses y biografía. Pulsa **Guardar perfil** al terminar.",
           "tip": "Los campos personalizados se conservan al importar. Pueden sincronizarse con la nube cuando esa función está activa.",
           "image": ""
         },
@@ -574,7 +574,7 @@
       "symbol": "♙",
       "eyebrow": "Suscripción y diagnóstico",
       "title": "Cuenta y licencia",
-      "summary": "Consulta el plan, la identificación del perfil y las herramientas de soporte.",
+      "summary": "Consulta el plan y el ID del perfil activo en TalkyTimes o Afternoonbreaks y accede a las herramientas de soporte.",
       "features": [
         {
           "title": "Licencia",
@@ -623,13 +623,13 @@
       "features": [
         {
           "title": "Sender no responde / no_receiver",
-          "body": "Comprueba que TalkyTimes está abierto en una pestaña compatible, que la extensión está actualizada y que has recargado la página. Si el envío quedó sin confirmar, consulta el chat antes de reintentar.",
+          "body": "Abre TalkyTimes o Afternoonbreaks en una pestaña compatible. Comprueba que la extensión esté actualizada y recarga la página. Si el envío quedó sin confirmar, consulta el chat antes de reintentar.",
           "tip": "No fuerces reintentos de resultados desconocidos: pueden duplicar mensajes.",
           "image": ""
         },
         {
           "title": "Los colores no cambian",
-          "body": "Comprueba que los contadores estén actualizados y que el chat cumpla todavía las condiciones. Prueba a recargar TalkyTimes y exportar el diagnóstico.",
+          "body": "Comprueba que los contadores estén actualizados y que el chat cumpla todavía las condiciones. Prueba a recargar la pestaña activa y exportar el diagnóstico.",
           "tip": "No uses un color como confirmación de ingresos reales.",
           "image": ""
         },
@@ -641,7 +641,7 @@
         },
         {
           "title": "Una frase prohibida se envía",
-          "body": "Guarda la lista de palabras, prueba el texto en el panel del filtro, recarga TalkyTimes y comprueba si el bloqueo funciona en la pantalla de origen.",
+          "body": "Guarda la lista de palabras, prueba el texto en el panel del filtro, recarga la página y comprueba si el bloqueo funciona en la pantalla de origen.",
           "tip": "Si persiste, detén ese tipo de envíos hasta resolver el fallo.",
           "image": ""
         },

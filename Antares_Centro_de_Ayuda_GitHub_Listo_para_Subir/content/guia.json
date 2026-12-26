@@ -1,8 +1,8 @@
 {
   "site_version": "1.1.71",
-  "hero_tag": "GUÍA DE USO · V1.1.71",
-  "hero_title": "Todo Antares,",
-  "hero_accent": "explicado en un lugar.",
+  "hero_tag": "GUÍA DE USO",
+  "hero_title": "Antares Helper",
+  "hero_accent": "para TalkyTimes y Afternoonbreaks",
   "hero_summary": "Aprende para qué sirve cada herramienta, cómo configurarla y qué comprobar antes de iniciar un proceso.",
   "sections": [
     {
@@ -14,7 +14,7 @@
       "features": [
         {
           "title": "Abrir y activar",
-          "body": "En TalkyTimes, abre el icono de Antares Helper. La extensión verifica el perfil y la licencia. Las funciones disponibles dependen del plan asociado.",
+          "body": "Abre tu perfil en TalkyTimes o Afternoonbreaks y pulsa el icono de Antares Helper. La extensión verifica el perfil y la licencia. Las funciones disponibles dependen del plan asociado.",
           "tip": "Comprueba el estado de la licencia en Cuenta si un módulo aparece bloqueado.",
           "image": ""
         },
@@ -81,7 +81,7 @@
         {
           "title": "🔵 Otros indicadores",
           "body": "Algunas conversaciones muestran un indicador azul cuando reúnen condiciones de cartas disponibles u otras señales de seguimiento.",
-          "tip": "Los colores dependen de contadores y datos de TalkyTimes; si están desactualizados, recarga y revisa el diagnóstico.",
+          "tip": "Los colores dependen de los contadores de la plataforma activa. Si están desactualizados, recarga la página y revisa el diagnóstico.",
           "image": ""
         }
       ]
@@ -153,7 +153,7 @@
         {
           "title": "Ritmo de envío",
           "body": "Ajusta los intervalos disponibles y controla el estado del lote con el botón principal.",
-          "tip": "Los envíos deben respetar las políticas y límites aplicables de TalkyTimes.",
+          "tip": "Respeta las políticas y los límites de envío de cada plataforma.",
           "image": ""
         }
       ]
@@ -207,7 +207,7 @@
         {
           "title": "Bucle infinito ON",
           "body": "El ciclo repite las pasadas con pausas hasta pulsar Detener, sujeto a las restricciones del servicio.",
-          "tip": "No significa que TalkyTimes permita acciones ilimitadas.",
+          "tip": "Respeta los límites de la plataforma que utilices, tanto en TalkyTimes como en Afternoonbreaks.",
           "image": ""
         },
         {
@@ -356,7 +356,7 @@
       "features": [
         {
           "title": "Licencia",
-          "body": "Antares asocia funciones disponibles al perfil autorizado de TalkyTimes.",
+          "body": "Antares vincula las funciones disponibles al perfil autorizado de TalkyTimes o Afternoonbreaks.",
           "tip": "Si cambias de perfil, comprueba el estado de activación.",
           "image": ""
         },
@@ -383,13 +383,13 @@
       "features": [
         {
           "title": "Sender no responde / no_receiver",
-          "body": "Comprueba que TalkyTimes está abierto en una pestaña compatible, que la extensión está actualizada y que has recargado la página. Si el envío quedó sin confirmar, consulta el chat antes de reintentar.",
+          "body": "Abre TalkyTimes o Afternoonbreaks en una pestaña compatible. Comprueba que la extensión esté actualizada y recarga la página. Si el envío quedó sin confirmar, consulta el chat antes de reintentar.",
           "tip": "No fuerces reintentos de resultados desconocidos: pueden duplicar mensajes.",
           "image": ""
         },
         {
           "title": "Los colores no cambian",
-          "body": "Comprueba que los contadores estén actualizados y que el chat cumpla todavía las condiciones. Prueba a recargar TalkyTimes y exportar el diagnóstico.",
+          "body": "Comprueba que los contadores estén actualizados y que el chat cumpla todavía las condiciones. Prueba a recargar la pestaña activa y exportar el diagnóstico.",
           "tip": "No uses un color como confirmación de ingresos reales.",
           "image": ""
         },
@@ -401,7 +401,7 @@
         },
         {
           "title": "Una frase prohibida se envía",
-          "body": "Guarda la lista de palabras, prueba el texto en el panel del filtro, recarga TalkyTimes y comprueba si el bloqueo funciona en la pantalla de origen.",
+          "body": "Guarda la lista de palabras, prueba el texto en el panel del filtro, recarga la página y comprueba si el bloqueo funciona en la pantalla de origen.",
           "tip": "Si persiste, detén ese tipo de envíos hasta resolver el fallo.",
           "image": ""
         },

@@ -56,7 +56,7 @@
     }
   }
   function render(data) {
-    document.title = 'Centro de Ayuda · Antares Helper';
+    document.title = 'Centro de ayuda · Antares Helper para TalkyTimes y Afternoonbreaks';
     $('#heroTag').textContent=data.hero_tag || 'CENTRO DE AYUDA';
     const h1=$('#heroHeading');h1.replaceChildren(document.createTextNode((data.hero_title||'Antares Helper')+' '),el('span','',data.hero_accent||'Centro de ayuda'));
     $('#heroSummary').textContent=data.hero_summary||'';
